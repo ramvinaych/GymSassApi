@@ -1,0 +1,213 @@
+<h4 class="fs-5 fw-bold mb-2">Subscription User</h4>
+<div class="card card-bg">
+  <div class="card-body">
+    <form action="" [formGroup]="subscriptionForm">
+      <div class="row">
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">Name <span
+                class="text-danger">*</span></label>
+            <input type="text" class="form-control form-control-sm" formControlName="name"
+              aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm">
+            <div *ngIf="subscriptionForm.controls['name']?.invalid && subscriptionForm.controls['name']?.touched">
+              <div *ngIf="subscriptionForm.controls['name'].errors?.['required']" class="validation-error">
+                Please enter your name.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">Email <span
+                class="text-danger">*</span></label>
+            <input type="text" class="form-control form-control-sm" formControlName="email"
+              aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm">
+            <div *ngIf="subscriptionForm.controls['email']?.invalid && subscriptionForm.controls['email']?.touched">
+              <div *ngIf="subscriptionForm.controls['email'].errors?.['required']" class="validation-error">
+                Please enter your email.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">Password<span
+                class="text-danger">*</span></label>
+            <input type="text" class="form-control form-control-sm" formControlName="password"
+              aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm">
+            <div *ngIf="subscriptionForm.controls['password']?.invalid && subscriptionForm.controls['password']?.touched">
+              <div *ngIf="subscriptionForm.controls['password'].errors?.['required']" class="validation-error">
+                Please enter your email.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">PhoneNumber <span
+                class="text-danger">*</span></label>
+            <input type="text" class="form-control form-control-sm" formControlName="phoneNumber"
+              aria-label="Sizing example input">
+            <div
+              *ngIf="subscriptionForm.controls['phoneNumber']?.invalid && subscriptionForm.controls['phoneNumber']?.touched">
+              <div *ngIf="subscriptionForm.controls['phoneNumber'].errors?.['required']" class="validation-error">
+                Please enter your phone number.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">Payment Status <span
+                class="text-danger">*</span></label>
+            <!-- <input type="text" class="form-control form-control-sm" formControlName="paymentStatus"
+              aria-label="Sizing example input"> -->
+            <select class="form-select" aria-label="Default select example" formControlName="paymentStatus">
+              <option value="Paid">Paid</option>
+              <option value="Pending">Pending</option>
+              <option value="Failed">Failed</option>
+            </select>
+            <div
+              *ngIf="subscriptionForm.controls['paymentStatus']?.invalid && subscriptionForm.controls['paymentStatus']?.touched">
+              <div *ngIf="subscriptionForm.controls['paymentStatus'].errors?.['required']" class="validation-error">
+                Please enter your payment status.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">Subscription Start Date <span
+                class="text-danger">*</span></label>
+            <input type="date" class="form-control form-control-sm" formControlName="subscriptionStartDate"
+              aria-label="Sizing example input">
+            <div
+              *ngIf="subscriptionForm.controls['subscriptionStartDate']?.invalid && subscriptionForm.controls['subscriptionStartDate']?.touched">
+              <div *ngIf="subscriptionForm.controls['subscriptionStartDate'].errors?.['required']"
+                class="validation-error">
+                Please enter your subscription start date.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">Subscription End Date <span
+                class="text-danger">*</span></label>
+            <input type="date" class="form-control form-control-sm" formControlName="subscriptionEndDate"
+              aria-label="Sizing example input">
+            <div
+              *ngIf="subscriptionForm.controls['subscriptionEndDate']?.invalid && subscriptionForm.controls['subscriptionEndDate']?.touched">
+              <div *ngIf="subscriptionForm.controls['subscriptionEndDate'].errors?.['required']"
+                class="validation-error">
+                Please enter your subscription end date.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-2 col-md-3 col-sm-6 col-12">
+          <div class="mb-3">
+            <label for="inputGroup-sizing-sm" class="f-s-12 fw-bold ms-2">SubscriptionType <span
+                class="text-danger">*</span></label>
+            <!-- <input type="text" class="form-control form-control-sm" formControlName="subscriptionType"
+              aria-label="Sizing example input"> -->
+            <select class="form-select" aria-label="Default select example" formControlName="subscriptionType">
+              <option value="Monthly">Monthly</option>
+              <option value="Yearly">Yearly</option>
+            </select>
+            <div
+              *ngIf="subscriptionForm.controls['subscriptionType']?.invalid && subscriptionForm.controls['subscriptionType']?.touched">
+              <div *ngIf="subscriptionForm.controls['subscriptionType'].errors?.['required']" class="validation-error">
+                Please enter your subscription type.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-auto col-md-3 col-sm-6 col-12 d-flex align-items-center gap-2">
+          <div class="d-flex gap-1">
+            <button type="button" class="btn btn-success btn-sm" *ngIf="id == 0" (click)="save('save')">Save</button>
+            <button type="button" class="btn btn-success btn-sm" *ngIf="id > 0" (click)="save('update')">Update</button>
+            <button type="button" class="btn btn-danger btn-sm" (click)="clearAll()">Cancel</button>
+          </div>
+        </div>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<div class="table-container">
+  <div class="d-flex justify-content-between mb-3">
+    <div>
+      <input type="text" class="form-control form-control-sm mb-3" placeholder="Search..." [(ngModel)]="search"
+        (ngModelChange)="subscriptionPaging({ page: pageNumber, pageSize: pageSize, Search: search })">
+    </div>
+    <div>
+
+    </div>
+
+  </div>
+  <table class="subscription-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone Number</th>
+        <th>Start Date</th>
+        <th>End Date</th>
+        <th>Subscription Type</th>
+        <th>Payment Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <ng-container *ngIf="userSubList.length > 0">
+        <tr *ngFor="let item of userSubList">
+          <td>{{ item.name }}</td>
+          <td>{{ item.email }}</td>
+          <td>{{ item.phoneNumber }}</td>
+          <td>{{ item.subscriptionStartDate |date:'dd/MM/yyyy HH:mm' }}</td>
+          <td>{{ item.subscriptionEndDate |date:'dd/MM/yyyy HH:mm' }}</td>
+          <td>{{ item.subscriptionType }}</td>
+          <td><span class="status {{ item.paymentStatus }}">{{ item.paymentStatus }}</span></td>
+          <td class="d-flex gap-2">
+            <button class="edit-btn" (click)="edit(item.id)">Edit</button>
+            <button class="delete-btn" (click)="inActive(item.id)">Delete</button>
+          </td>
+        </tr>
+      </ng-container>
+      <ng-container *ngIf="userSubList.length === 0">
+        <tr>
+          <td colspan="8" class="text-center">No subscription users found.</td>
+        </tr>
+      </ng-container>
+      <!-- Add more rows dynamically as needed -->
+    </tbody>
+  </table>
+
+  <div class="d-flex justify-content-between mt-3">
+    <app-pagination [totalItems]="totalItems" [pageSize]="pageSize" [currentPage]="pageNumber"
+      (pageChanged)="changePage($event)">
+    </app-pagination>
+
+    <div>
+      <select class="form-select" aria-label="Default select example" (change)="onchangePage($event)">
+        <option selected value="10">10</option>
+        <option value="25">25</option>
+        <option value="75">75</option>
+        <option value="100">100</option>
+      </select>
+    </div>
+
+  </div>
+
+
+</div>

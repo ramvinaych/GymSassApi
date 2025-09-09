@@ -1,0 +1,120 @@
+.card {
+  border: none;
+}
+
+.card h3 {
+  letter-spacing: 1px;
+}
+
+.form-control, .form-select {
+  border-radius: 10px;
+}
+
+button {
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #0d6efd;
+  transform: translateY(-2px);
+}
+
+.card-bg{
+  background: linear-gradient(45deg, #cdebc9, #f9b7b7);
+
+}
+
+
+.validation-error {
+  color: #d8000c;
+  background-color: #ffbaba;
+  border: 1px solid #d8000c;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.validation-error::before {
+  content: "⚠️";
+  font-size: 16px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.validation-error {
+  animation: fadeIn 0.3s ease-in both;
+}
+
+.table-container {
+  padding: 20px;
+  background: #f5f9fc;
+  border-radius: 8px;
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.subscription-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.subscription-table thead {
+  background: linear-gradient(to right, #d4edda, #f8d7da);
+  color: #333;
+}
+
+.subscription-table th, .subscription-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.subscription-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.status.paid {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.status.unpaid {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #17a2b8;
+  color: white;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
